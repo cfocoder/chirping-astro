@@ -5,46 +5,32 @@ translationKey: privacy
 showInNav: false
 ---
 
-This page explains how **CFOCoder** handles privacy.
+This Privacy Policy explains what information may be processed when you visit **CFOCoder** (https://cfocoder.com), a personal technology blog by **Héctor Sánchez**. The site is generated as a static website and delivered through hosting and content-delivery services.
 
-CFOCoder is a personal technical blog by **Héctor Sánchez**. The site is currently published as a static website: pages are generated ahead of time and served as files, instead of running on WordPress for each visit.
+## Information processed when you visit
 
-## What this site collects
+The site does not require an account and does not provide forms for submitting personal information. However, the hosting and delivery infrastructure may automatically process technical data needed to deliver and secure the site, such as your IP address, browser and device details, requested URL, referring page, and request timestamps. The provider may retain security, reliability, and performance logs under its own policies.
 
-This site does not ask you to create an account, log in, or submit personal information.
+## Cookies and browser storage
 
-Like most websites, the hosting and delivery infrastructure may process basic technical information needed to serve the site, such as:
+The site may store a preference such as your selected light or dark theme in your browser. The search feature uses Pagefind, which searches a static index in your browser and does not send search queries to a server-side search database. Your browser settings let you inspect or remove locally stored data.
 
-- IP address
-- browser and device information
-- requested URL
-- timestamp
-- basic security and performance logs
+## Analytics and advertising
 
-These logs are handled by the hosting/CDN provider and are mainly used for security, reliability, abuse prevention, and troubleshooting.
-
-## Cookies and local storage
-
-The site may use browser storage for basic preferences, such as the selected light/dark theme.
-
-The search feature is powered by Pagefind. It runs locally in your browser against a static search index and does not require a server-side search database.
-
-## Analytics
-
-At the moment, this Astro version of the site does not include a dedicated analytics tracking script in the source code.
-
-If analytics is enabled in the future, it should be used only to understand aggregate traffic and improve the content of the blog. If Matomo or a similar privacy-friendly analytics tool is added, this page should be updated with the relevant opt-out information.
+The site source currently does not include a dedicated analytics or advertising tracking script. If this changes, this policy will be updated to identify the service and explain the choices available to visitors.
 
 ## Third-party services
 
-The site may rely on third-party infrastructure or services, including:
+CFOCoder uses Cloudflare Pages and Cloudflare's delivery infrastructure to host and serve the site. GitHub hosts the source code and supports the deployment workflow. Those providers may process technical information as described in their respective privacy policies. Some pages may link to external websites; their privacy practices are outside the control of CFOCoder. The site does not currently embed comments, newsletters, or third-party analytics.
 
-- Cloudflare Pages / Cloudflare CDN for hosting and delivery
-- GitHub for source-code hosting and deployment workflow
-- Browser-loaded assets required by the theme or static site build
+## How to contact me
 
-If comments, embeds, newsletters, or external analytics are enabled later, this page should be updated accordingly.
+For privacy questions or requests related to this site, contact Héctor Sánchez at [hector@datacoder.net](mailto:hector@datacoder.net).
 
-## Contact
+## Changes to this policy
 
-For privacy-related questions about this site, contact Héctor Sánchez through the public contact channels linked from the blog.
+This policy may be updated when the site's features or services change. The date below indicates the latest revision.
+
+**Last updated: December 14, 2026**
+
+This page provides general information and is not legal advice.
