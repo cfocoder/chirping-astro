@@ -29,12 +29,19 @@ Shiny is available for both R and Python. That means I can use the same general 
 
 The part that made the slider example click for me is reactivity: when the user changes an input, Shiny knows which calculations and outputs depend on it and updates the relevant output.[8]
 
-```mermaid
+```ashtml
+<figure class="not-prose my-8 rounded-2xl border border-base-content/10 bg-base-200/50 p-4 shadow-sm">
+  <pre class="mermaid">
 flowchart LR
     U[User changes a control] --> I[Input value changes]
-    I --> R[Reactive calculation<br/>R or Python]
+    I --> R[Reactive calculation in R or Python]
     R --> O[Plot, table, or text updates]
     O --> B[Browser displays the result]
+  </pre>
+  <figcaption class="mt-3 text-center text-sm italic text-base-content/60">
+    Shiny reacts to an input change, updates the dependent output, and displays the result in the browser.
+  </figcaption>
+</figure>
 ```
 
 ## How Shiny compares with similar tools
@@ -51,8 +58,6 @@ Streamlit makes it quick to turn a Python script into an app; Marimo starts with
 | Dash      | Python      | A component-based app framework where callback functions connect inputs to outputs.[11]                                    |
 
 For my current work, Shiny stood out because I can use R for a structured app and also explore a Python version later. Marimo is attractive when I want the notebook itself to be the main artifact. Streamlit is appealing for a quick Python app, while Dash gives me explicit callback wiring. The best fit depends on whether I am starting from an analysis notebook or designing an app for other people to use.
-
-![A Quarto notebook flowing through a Docker server into a browser-based Shiny dashboard](/images/2026/12/shiny-quarto-coolify-cover.png)
 
 ## The short version
 
@@ -76,15 +81,22 @@ I hosted both examples with Shiny Server Open Source on my Hetzner server. Cooli
 
 The simplified flow is:
 
-```mermaid
+```ashtml
+<figure class="not-prose my-8 rounded-2xl border border-base-content/10 bg-base-200/50 p-4 shadow-sm">
+  <pre class="mermaid">
 flowchart LR
-    S[Source in Positron<br/>.qmd or .ipynb] --> Q[Quarto preview or render]
-    Q -->|static| H[HTML + assets]
+    S[Positron source: .qmd or .ipynb] --> Q[Quarto preview or render]
+    Q -->|static| H[HTML and assets]
     Q -->|interactive R| R[Prerendered Quarto Shiny app]
     H --> SS[Shiny Server OSS]
     R --> SS
-    SS --> C[Coolify proxy<br/>HTTPS on shiny.cfocoder.com]
+    SS --> C[Coolify proxy with HTTPS on shiny.cfocoder.com]
     C --> B[Browser]
+  </pre>
+  <figcaption class="mt-3 text-center text-sm italic text-base-content/60">
+    Both static output and the interactive R app are served through Shiny Server OSS behind Coolify.
+  </figcaption>
+</figure>
 ```
 
 ## Static HTML: render once, serve many times
